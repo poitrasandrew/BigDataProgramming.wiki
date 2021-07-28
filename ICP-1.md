@@ -6,7 +6,7 @@
 Write brief explanation here:
 First I used hdfs dfs -put to put both files into the hadoop folder.
 
-Then I used hdfs dfs -appendToFile with both files to append each of them to an empty file.
+Then I used ********_**_hdfs dfs -appendToFile_**_******** with both files to append each of them to an empty file.
 
 I checked HUE to ensure that the files appended succesfully.
 
